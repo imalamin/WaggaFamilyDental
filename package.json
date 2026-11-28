@@ -1,0 +1,8 @@
+{
+  "name": "wagga-family-dentist-concept",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Concept redesign of waggafamilydentist.com.au with appointment requests and a front-desk assistant",
+  "engines": { "node": ">=18" }
+}
