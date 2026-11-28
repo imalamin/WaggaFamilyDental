@@ -4,7 +4,7 @@
 
 export const PRACTICE = {
   name: "Wagga Family Dentist",
-  dentists: ["Dr Mabinse", "Dr Edwin"], // husband-and-wife team (CONFIRM full names & qualifications)
+  dentists: ["Dr Mabinse John BDS", "Dr Edwin John BDS"], // from the practice sign; CONFIRM
   email: "reception@waggafamilydentist.com.au",
   locations: {
     wagga: {
@@ -111,7 +111,7 @@ export function validateRequest(body = {}) {
 // Knowledge used by the AI assistant and the offline FAQ fallback.
 export const KNOWLEDGE = `
 PRACTICE: Wagga Family Dentist — family-run, independent dental practice (not corporate).
-Dentists: Dr Mabinse and Dr Edwin, a husband-and-wife team. Their experience covers hospital emergency departments, school dental care, aged care and private clinics, first in Victorian towns and suburbs and now Wagga Wagga and Tumbarumba.
+Dentists: Dr Mabinse John BDS and Dr Edwin John BDS, a husband-and-wife team. QIP accredited practice (CONFIRM). Their experience covers hospital emergency departments, school dental care, aged care and private clinics, first in Victorian towns and suburbs and now Wagga Wagga and Tumbarumba.
 LOCATIONS & HOURS:
 - Wagga Wagga, 193 Tarcutta Street, Wagga Wagga NSW 2650, phone 02 6921 4222. Mon 9am–6pm, Wed 9am–5pm, Thu 2pm–8pm, Fri 9am–5pm.
 - Tumbarumba, 2 The Parade, Tumbarumba NSW 2653, phone 02 6948 2151. Tue 9am–5pm, Thu 9am–12pm.

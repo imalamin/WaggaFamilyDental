@@ -30,7 +30,7 @@ export const FAQ = [
   { k: ["clean", "steril", "hygiene", "covid", "safe"],
     a: "All instruments are sterilised to Australian standards, and we're happy to show you around the practice if you'd like." },
   { k: ["dentist", "doctor", "who", "team", "mabinse", "edwin"],
-    a: "Our dentists are Dr Mabinse and Dr Edwin, a husband-and-wife team with experience across hospital emergency departments, school dental care, aged care and private practice." },
+    a: "Our dentists are Dr Mabinse John and Dr Edwin John (both BDS), a husband-and-wife team with experience across hospital emergency departments, school dental care, aged care and private practice." },
 ];
 
 export function faqAnswer(text = "") {
