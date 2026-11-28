@@ -55,3 +55,12 @@ Leave the environment variables **unset** for the pitch. That keeps the site in 
 - The assistant never gives clinical advice, never asks for health details, sends emergencies to the phone or 000, and doesn't quote prices.
 - The booking form collects only contact details and a preferred time, and tells patients not to include medical details.
 - The privacy policy describes the automated tools, as required from 10 Dec 2026.
+
+## v2 redesign notes
+
+- The design uses the practice's own brand (violet and lime from their logo, the tagline "Experience the gentle difference", their logo and their practice photo, both loaded from their current site). Before go-live, copy the logo and photos into `public/assets/img/`.
+- The hero 3D tooth is `src/hero3d.js` (three.js r187), bundled to `public/assets/hero3d.js`:
+  `npm i three esbuild && npx esbuild src/hero3d.js --bundle --format=esm --minify --outfile=public/assets/hero3d.js`
+  It loads after the page has finished loading, pauses when scrolled off-screen, respects reduced-motion settings, and falls back to a static drawing if the browser has no WebGL.
+- The locations map is a Google Maps embed. It loads only when scrolled near, and switches between Wagga and Tumbarumba.
+- CONFIRM with the practice: "QIP accredited" (their site shows the QIP badge), the dentists' names from their sign (Dr Mabinse John BDS, Dr Edwin John BDS), and their preferred-provider health funds.
